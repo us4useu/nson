@@ -1,0 +1,15 @@
+// SPDX-FileCopyrightText: Copyright (c) 2026 us4us Ltd.
+// SPDX-License-Identifier: MIT
+
+#pragma once
+
+// Various MSVC and MSVC-compatible (clang-cl) shims
+// Macros to make it somewhat clean to write universal code.
+
+#if __has_cpp_attribute(msvc::no_unique_address)
+    #define __nson_no_unique_address [[msvc::no_unique_address]]
+#elif __has_cpp_attribute(no_unique_address)
+    #define __nson_no_unique_address [[no_unique_address]]
+#else
+    #define __nson_no_unique_address
+#endif

@@ -1,0 +1,40 @@
+// SPDX-FileCopyrightText: Copyright (c) 2026 us4us Ltd.
+// SPDX-License-Identifier: MIT
+
+#pragma once
+
+#include <concepts>
+#include <utility>
+
+#include "pain"
+
+namespace nson {
+
+/**
+ * A RAII class that executes functions on scope entry and exit. 
+ * The entry function is called when the ScopeGuard is constructed,
+ * and the exit function is guaranteed to be called even if an exception is thrown.
+ */
+template<std::invocable OnExit> class [[nodiscard]] ScopeGuard {
+    [[__nson_no_unique_address]] OnExit onExit;
+
+public:
+    /**
+     * Constructs a ScopeGuard with an entry and exit function.
+     * @tparam OnEnter The type of the entry function, which must be invocable.
+     * @param onEnter The function to call upon entering the scope.
+     * @param onExit The function to call upon exiting the scope.
+     */
+    template<std::invocable OnEnter>
+    [[nodiscard]] constexpr ScopeGuard(OnEnter &&onEnter, OnExit onExit) : onExit(std::move(onExit)) {
+        std::invoke(std::forward<OnEnter>(onEnter));
+    }
+
+    ScopeGuard(const ScopeGuard &) = delete;
+    ScopeGuard &operator=(const ScopeGuard &) = delete;
+    ScopeGuard(ScopeGuard &&) = delete;
+    ScopeGuard &operator=(ScopeGuard &&) = delete;
+
+    constexpr ~ScopeGuard() { std::invoke(std::move(onExit)); }
+};
+};// namespace nson

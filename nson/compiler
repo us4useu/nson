@@ -23,7 +23,7 @@ constexpr Compiler COMPILER = Compiler::UNKNOWN;
  * A static, constexpr variable that holds the specific compiler being used to compile the code.
  */
 constexpr CompilerSpecific COMPILER_SPECIFIC = CompilerSpecific::UNKNOWN;
-#endif
+#else// DOXYGEN
 
 #if defined(__clang__)
 constexpr Compiler COMPILER = Compiler::CLANG;
@@ -50,5 +50,7 @@ constexpr CompilerSpecific COMPILER_SPECIFIC = CompilerSpecific::MSVC;
 constexpr Compiler COMPILER = Compiler::UNKNOWN;
 constexpr CompilerSpecific COMPILER_SPECIFIC = CompilerSpecific::UNKNOWN;
 #endif
+
+#endif// DOXYGEN
 
 };// namespace nson

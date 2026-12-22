@@ -69,6 +69,7 @@
 <li class="toctree-l4"><a class="reference internal" href="#_CPPv4N4nson16WHITESPACE_CHARSE"><code class="docutils literal notranslate"><span class="pre">WHITESPACE_CHARS</span></code></a></li>
 <li class="toctree-l4"><a class="reference internal" href="#_CPPv4I0EN4nson20is_nttp_compatible_vE"><code class="docutils literal notranslate"><span class="pre">is_nttp_compatible_v</span></code></a></li>
 <li class="toctree-l4"><a class="reference internal" href="#_CPPv4I_NSt6size_tEEN4nson9CharArrayE"><code class="docutils literal notranslate"><span class="pre">nson::CharArray</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="#_CPPv4I_NSt9invocableEEN4nson10ScopeGuardE"><code class="docutils literal notranslate"><span class="pre">nson::ScopeGuard</span></code></a></li>
 <li class="toctree-l4"><a class="reference internal" href="#_CPPv4I0_bEN4nson20safe_underlying_typeE"><code class="docutils literal notranslate"><span class="pre">nson::safe_underlying_type</span></code></a></li>
 <li class="toctree-l4"><a class="reference internal" href="#_CPPv4I0EN4nson20safe_underlying_typeI1TXL1EEEE"><code class="docutils literal notranslate"><span class="pre">nson::safe_underlying_type&lt;</span> <span class="pre">T,</span> <span class="pre">true</span> <span class="pre">&gt;</span></code></a></li>
 <li class="toctree-l4"><a class="reference internal" href="#_CPPv4I0EN4nson18is_nttp_compatibleE"><code class="docutils literal notranslate"><span class="pre">nson::is_nttp_compatible</span></code></a></li>
@@ -677,6 +678,60 @@
 <dl class="cpp var">
 <dt class="sig sig-object cpp" id="_CPPv4N4nson9CharArray6bufferE">
 <span id="_CPPv3N4nson9CharArray6bufferE"></span><span id="_CPPv2N4nson9CharArray6bufferE"></span><span id="nson::CharArray::buffer__cA"></span><span class="target" id="structnson_1_1CharArray_1afb84de3fdb365e4b35e9e6717ea8e61c"></span><span class="kt"><span class="pre">char</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">buffer</span></span></span><span class="p"><span class="pre">[</span></span><a class="reference internal" href="#_CPPv4I_NSt6size_tEEN4nson9CharArrayE" title="nson::CharArray::N"><span class="n"><span class="pre">N</span></span></a><span class="p"><span class="pre">]</span></span><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="p"><span class="pre">{</span></span><span class="p"><span class="pre">}</span></span><a class="headerlink" href="#_CPPv4N4nson9CharArray6bufferE" title="Link to this definition"></a><br /></dt>
+<dd></dd></dl>
+
+</div>
+</dd></dl>
+
+<dl class="cpp class">
+<dt class="sig sig-object cpp" id="_CPPv4I_NSt9invocableEEN4nson10ScopeGuardE">
+<span id="_CPPv3I_NSt9invocableEEN4nson10ScopeGuardE"></span><span id="_CPPv2I_NSt9invocableEEN4nson10ScopeGuardE"></span><span class="k"><span class="pre">template</span></span><span class="p"><span class="pre">&lt;</span></span><span class="n"><span class="pre">std</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">invocable</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">OnExit</span></span></span><span class="p"><span class="pre">&gt;</span></span><br /><span class="target" id="classnson_1_1ScopeGuard"></span><span class="k"><span class="pre">class</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">ScopeGuard</span></span></span><a class="headerlink" href="#_CPPv4I_NSt9invocableEEN4nson10ScopeGuardE" title="Link to this definition"></a><br /></dt>
+<dd><div class="docutils container">
+<em>#include &lt;scope&gt;</em></div>
+<p>A RAII class that executes functions on scope entry and exit. </p>
+<p>The entry function is called when the <a class="reference internal" href="#classnson_1_1ScopeGuard"><span class="std std-ref">ScopeGuard</span></a> is constructed, and the exit function is guaranteed to be called even if an exception is thrown. </p>
+<div class="breathe-sectiondef docutils container">
+<p class="breathe-sectiondef-title rubric" id="breathe-section-title-public-functions">Public Functions</p>
+<dl class="cpp function">
+<dt class="sig sig-object cpp" id="_CPPv4I_NSt9invocableEEN4nson10ScopeGuard10ScopeGuardERR7OnEnter6OnExit">
+<span id="_CPPv3I_NSt9invocableEEN4nson10ScopeGuard10ScopeGuardERR7OnEnter6OnExit"></span><span id="_CPPv2I_NSt9invocableEEN4nson10ScopeGuard10ScopeGuardERR7OnEnter6OnExit"></span><span class="k"><span class="pre">template</span></span><span class="p"><span class="pre">&lt;</span></span><span class="n"><span class="pre">std</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">invocable</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">OnEnter</span></span></span><span class="p"><span class="pre">&gt;</span></span><br /><span class="target" id="classnson_1_1ScopeGuard_1ae100f334cddc08d7ef440b4c76ba4976"></span><span class="k"><span class="pre">inline</span></span><span class="w"> </span><span class="k"><span class="pre">constexpr</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">ScopeGuard</span></span></span><span class="sig-paren">(</span><a class="reference internal" href="#_CPPv4I_NSt9invocableEEN4nson10ScopeGuard10ScopeGuardERR7OnEnter6OnExit" title="nson::ScopeGuard::ScopeGuard::OnEnter"><span class="n"><span class="pre">OnEnter</span></span></a><span class="w"> </span><span class="p"><span class="pre">&amp;</span></span><span class="p"><span class="pre">&amp;</span></span><span class="n sig-param"><span class="pre">onEnter</span></span>, <a class="reference internal" href="#_CPPv4I_NSt9invocableEEN4nson10ScopeGuardE" title="nson::ScopeGuard::OnExit"><span class="n"><span class="pre">OnExit</span></span></a><span class="w"> </span><span class="n sig-param"><span class="pre">onExit</span></span><span class="sig-paren">)</span><a class="headerlink" href="#_CPPv4I_NSt9invocableEEN4nson10ScopeGuard10ScopeGuardERR7OnEnter6OnExit" title="Link to this definition"></a><br /></dt>
+<dd><p>Constructs a <a class="reference internal" href="#classnson_1_1ScopeGuard"><span class="std std-ref">ScopeGuard</span></a> with an entry and exit function. </p>
+<dl class="field-list simple">
+<dt class="field-odd">Template Parameters<span class="colon">:</span></dt>
+<dd class="field-odd"><p><strong>OnEnter</strong> – The type of the entry function, which must be invocable. </p>
+</dd>
+<dt class="field-even">Parameters<span class="colon">:</span></dt>
+<dd class="field-even"><ul class="simple">
+<li><p><strong>onEnter</strong> – The function to call upon entering the scope. </p></li>
+<li><p><strong>onExit</strong> – The function to call upon exiting the scope. </p></li>
+</ul>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="cpp function">
+<dt class="sig sig-object cpp" id="_CPPv4N4nson10ScopeGuard10ScopeGuardERK10ScopeGuard">
+<span id="_CPPv3N4nson10ScopeGuard10ScopeGuardERK10ScopeGuard"></span><span id="_CPPv2N4nson10ScopeGuard10ScopeGuardERK10ScopeGuard"></span><span id="nson::ScopeGuard::ScopeGuard__ScopeGuardCR"></span><span class="target" id="classnson_1_1ScopeGuard_1aa65d707711bee653778ef5fedb917dad"></span><span class="sig-name descname"><span class="n"><span class="pre">ScopeGuard</span></span></span><span class="sig-paren">(</span><span class="k"><span class="pre">const</span></span><span class="w"> </span><a class="reference internal" href="#_CPPv4N4nson10ScopeGuard10ScopeGuardERK10ScopeGuard" title="nson::ScopeGuard::ScopeGuard"><span class="n"><span class="pre">ScopeGuard</span></span></a><span class="p"><span class="pre">&amp;</span></span><span class="sig-paren">)</span><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="k"><span class="pre">delete</span></span><a class="headerlink" href="#_CPPv4N4nson10ScopeGuard10ScopeGuardERK10ScopeGuard" title="Link to this definition"></a><br /></dt>
+<dd></dd></dl>
+
+<dl class="cpp function">
+<dt class="sig sig-object cpp" id="_CPPv4N4nson10ScopeGuardaSERK10ScopeGuard">
+<span id="_CPPv3N4nson10ScopeGuardaSERK10ScopeGuard"></span><span id="_CPPv2N4nson10ScopeGuardaSERK10ScopeGuard"></span><span id="nson::ScopeGuard::assign-operator__ScopeGuardCR"></span><span class="target" id="classnson_1_1ScopeGuard_1ad7a8d83538670101c7b88880d87de827"></span><a class="reference internal" href="#_CPPv4I_NSt9invocableEEN4nson10ScopeGuardE" title="nson::ScopeGuard"><span class="n"><span class="pre">ScopeGuard</span></span></a><span class="w"> </span><span class="p"><span class="pre">&amp;</span></span><span class="sig-name descname"><span class="k"><span class="pre">operator</span></span><span class="o"><span class="pre">=</span></span></span><span class="sig-paren">(</span><span class="k"><span class="pre">const</span></span><span class="w"> </span><a class="reference internal" href="#_CPPv4I_NSt9invocableEEN4nson10ScopeGuardE" title="nson::ScopeGuard"><span class="n"><span class="pre">ScopeGuard</span></span></a><span class="p"><span class="pre">&amp;</span></span><span class="sig-paren">)</span><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="k"><span class="pre">delete</span></span><a class="headerlink" href="#_CPPv4N4nson10ScopeGuardaSERK10ScopeGuard" title="Link to this definition"></a><br /></dt>
+<dd></dd></dl>
+
+<dl class="cpp function">
+<dt class="sig sig-object cpp" id="_CPPv4N4nson10ScopeGuard10ScopeGuardERR10ScopeGuard">
+<span id="_CPPv3N4nson10ScopeGuard10ScopeGuardERR10ScopeGuard"></span><span id="_CPPv2N4nson10ScopeGuard10ScopeGuardERR10ScopeGuard"></span><span id="nson::ScopeGuard::ScopeGuard__ScopeGuardRR"></span><span class="target" id="classnson_1_1ScopeGuard_1a965a58903325f7e9f4d9c79330a25691"></span><span class="sig-name descname"><span class="n"><span class="pre">ScopeGuard</span></span></span><span class="sig-paren">(</span><a class="reference internal" href="#_CPPv4N4nson10ScopeGuard10ScopeGuardERR10ScopeGuard" title="nson::ScopeGuard::ScopeGuard"><span class="n"><span class="pre">ScopeGuard</span></span></a><span class="p"><span class="pre">&amp;</span></span><span class="p"><span class="pre">&amp;</span></span><span class="sig-paren">)</span><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="k"><span class="pre">delete</span></span><a class="headerlink" href="#_CPPv4N4nson10ScopeGuard10ScopeGuardERR10ScopeGuard" title="Link to this definition"></a><br /></dt>
+<dd></dd></dl>
+
+<dl class="cpp function">
+<dt class="sig sig-object cpp" id="_CPPv4N4nson10ScopeGuardaSERR10ScopeGuard">
+<span id="_CPPv3N4nson10ScopeGuardaSERR10ScopeGuard"></span><span id="_CPPv2N4nson10ScopeGuardaSERR10ScopeGuard"></span><span id="nson::ScopeGuard::assign-operator__ScopeGuardRR"></span><span class="target" id="classnson_1_1ScopeGuard_1abc2cd3086af33799f59ebc9c7d07dadd"></span><a class="reference internal" href="#_CPPv4I_NSt9invocableEEN4nson10ScopeGuardE" title="nson::ScopeGuard"><span class="n"><span class="pre">ScopeGuard</span></span></a><span class="w"> </span><span class="p"><span class="pre">&amp;</span></span><span class="sig-name descname"><span class="k"><span class="pre">operator</span></span><span class="o"><span class="pre">=</span></span></span><span class="sig-paren">(</span><a class="reference internal" href="#_CPPv4I_NSt9invocableEEN4nson10ScopeGuardE" title="nson::ScopeGuard"><span class="n"><span class="pre">ScopeGuard</span></span></a><span class="p"><span class="pre">&amp;</span></span><span class="p"><span class="pre">&amp;</span></span><span class="sig-paren">)</span><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="k"><span class="pre">delete</span></span><a class="headerlink" href="#_CPPv4N4nson10ScopeGuardaSERR10ScopeGuard" title="Link to this definition"></a><br /></dt>
+<dd></dd></dl>
+
+<dl class="cpp function">
+<dt class="sig sig-object cpp" id="_CPPv4N4nson10ScopeGuardD0Ev">
+<span id="_CPPv3N4nson10ScopeGuardD0Ev"></span><span id="_CPPv2N4nson10ScopeGuardD0Ev"></span><span id="nson::ScopeGuard::~ScopeGuardCE"></span><span class="target" id="classnson_1_1ScopeGuard_1a428ebd3c7b0ca8ab3a14171b4ed68e76"></span><span class="k"><span class="pre">inline</span></span><span class="w"> </span><span class="k"><span class="pre">constexpr</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">~ScopeGuard</span></span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><a class="headerlink" href="#_CPPv4N4nson10ScopeGuardD0Ev" title="Link to this definition"></a><br /></dt>
 <dd></dd></dl>
 
 </div>

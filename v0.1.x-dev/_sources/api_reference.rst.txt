@@ -28,10 +28,14 @@ Every header is extensionless and included as ``#include <nson/name>``.
      - Compile-time feature flags for the current toolchain (``nson::features::*``).
    * - ``nson/math``
      - ``constexpr`` numeric helpers that the standard library lacks, such as integral ``pow``.
+   * - ``nson/pain``
+     - Various MSVC and MSVC-esque (clang-cl) compatibility shims, such as ``__nson_no_unique_address``.
    * - ``nson/platform``
      - Compile-time detection of the platform in use (``nson::PLATFORM``, ``nson::IS_WINDOWS``, ``nson::IS_LINUX``).
    * - ``nson/reflection``
      - Compile-time type names (``nson::reflection::type_name``).
+   * - ``nson/scope``
+     - A simple, universal RAII scope guard (``nson::scope_guard``).
    * - ``nson/string``
      - String conversion and formatting: ``to_string``, ``join``, ``trim``.
    * - ``nson/tui``

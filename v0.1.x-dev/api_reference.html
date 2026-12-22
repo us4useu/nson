@@ -150,11 +150,17 @@
 <tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">nson/math</span></code></p></td>
 <td><p><code class="docutils literal notranslate"><span class="pre">constexpr</span></code> numeric helpers that the standard library lacks, such as integral <code class="docutils literal notranslate"><span class="pre">pow</span></code>.</p></td>
 </tr>
-<tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">nson/platform</span></code></p></td>
+<tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">nson/pain</span></code></p></td>
+<td><p>Various MSVC and MSVC-esque (clang-cl) compatibility shims, such as <code class="docutils literal notranslate"><span class="pre">__nson_no_unique_address</span></code>.</p></td>
+</tr>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">nson/platform</span></code></p></td>
 <td><p>Compile-time detection of the platform in use (<code class="docutils literal notranslate"><span class="pre">nson::PLATFORM</span></code>, <code class="docutils literal notranslate"><span class="pre">nson::IS_WINDOWS</span></code>, <code class="docutils literal notranslate"><span class="pre">nson::IS_LINUX</span></code>).</p></td>
 </tr>
-<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">nson/reflection</span></code></p></td>
+<tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">nson/reflection</span></code></p></td>
 <td><p>Compile-time type names (<code class="docutils literal notranslate"><span class="pre">nson::reflection::type_name</span></code>).</p></td>
+</tr>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">nson/scope</span></code></p></td>
+<td><p>A simple, universal RAII scope guard (<code class="docutils literal notranslate"><span class="pre">nson::scope_guard</span></code>).</p></td>
 </tr>
 <tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">nson/string</span></code></p></td>
 <td><p>String conversion and formatting: <code class="docutils literal notranslate"><span class="pre">to_string</span></code>, <code class="docutils literal notranslate"><span class="pre">join</span></code>, <code class="docutils literal notranslate"><span class="pre">trim</span></code>.</p></td>
